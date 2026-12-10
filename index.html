@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basireddy Amrutha - Profile</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 420px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .cover-banner {
+            height: 110px;
+            background: linear-gradient(135deg, #2563eb, #3b82f6);
+        }
+
+        .initials-avatar {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            border: 4px solid #ffffff;
+            margin: -48px auto 0;
+            background-color: #1e293b;
+            color: #ffffff;
+            font-size: 2rem;
+            font-weight: 700;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            letter-spacing: 1px;
+        }
+
+        .profile-info {
+            padding: 16px 24px 28px;
+        }
+
+        .name {
+            font-size: 1.5rem;
+            color: #1e293b;
+            font-weight: 700;
+        }
+
+        .title {
+            font-size: 0.95rem;
+            color: #2563eb;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            color: #475569;
+            font-weight: 500;
+            margin-top: 2px;
+        }
+
+        .bio {
+            font-size: 0.9rem;
+            color: #64748b;
+            line-height: 1.5;
+            margin-top: 14px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .skill-tag {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 5px 12px;
+            border-radius: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+
+        .btn-primary {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn-outline {
+            border: 1.5px solid #cbd5e1;
+            color: #334155;
+        }
+
+        .btn-outline:hover {
+            background-color: #f8fafc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <!-- Top Banner -->
+        <div class="cover-banner"></div>
+
+        <!-- Initials Badge (No Photo) -->
+        <div class="initials-avatar">BA</div>
+
+        <!-- Main Info -->
+        <div class="profile-info">
+            <h1 class="name">Basireddy Amrutha</h1>
+            <p class="title">B.Tech Student — CSE (Core)</p>
+            <p class="subtitle">3rd Year Undergraduate</p>
+            <p class="bio">
+                Computer Science & Engineering student passionate about software development, problem-solving, and building web projects.
+            </p>
+
+            <!-- Skills / Tags -->
+            <div class="skills">
+                <span class="skill-tag">C / C++</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Data Structures</span>
+                <span class="skill-tag">HTML & CSS</span>
+                <span class="skill-tag">Git & GitHub</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" class="btn btn-primary">GitHub</a>
+                <a href="mailto:amrutha@example.com" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
